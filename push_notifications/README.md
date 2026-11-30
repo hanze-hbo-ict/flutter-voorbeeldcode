@@ -6,15 +6,8 @@ Dit voorbeeld vertelt hoe je de boel moet opzetten om push-notificaties op iOS a
 
 Als het goed is zijn alle dependencies in `pubspec.yaml` meegekomen, maar voor de zekerheid staan ze hieronder ook nog even:
 
-```yaml
-dependencies:
-  flutter:
-    sdk: flutter
-  cupertino_icons: ^1.0.2
-
-  overlay_support:
-  firebase_core:
-  firebase_messaging:
+```shell
+flutter pub add overlay_support firebase_core firebase_messaging
 ```
 
 ## Registreren van de app bij Firebase en bij Apple

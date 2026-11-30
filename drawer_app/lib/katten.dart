@@ -17,6 +17,7 @@ class KattenImageScreen extends StatefulWidget {
 
 class _CatImageState extends State<KattenImageScreen> {
   Key _refreshKey = UniqueKey();
+  final _snackbar = SnackBar(content: Text("Nieuwe kat opgehaald"));
 
   @override
   Widget build(BuildContext context) {
@@ -31,7 +32,19 @@ class _CatImageState extends State<KattenImageScreen> {
         body: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
-            children: <Widget>[_getCatImage(), _getButton()],
+            children: <Widget>[
+              _getCatImage(),
+              ElevatedButton(
+                onPressed: () {
+                  //setState(() {
+                  //  _refreshKey = UniqueKey();
+                  //});
+                  ScaffoldMessenger.of(context).showSnackBar(_snackbar);
+                },
+                child: Text("check"),
+              ),
+            ],
+            // _getButton()],
           ),
         ),
         drawer: Drawer(
@@ -91,7 +104,12 @@ class _CatImageState extends State<KattenImageScreen> {
 
   Widget _getButton() {
     return ElevatedButton(
-      onPressed: () => setState(() => _refreshKey = UniqueKey()),
+      onPressed: () {
+        setState(() {
+          _refreshKey = UniqueKey();
+        });
+        ScaffoldMessenger.of(context).showSnackBar(_snackbar);
+      },
       child: const Text('Doe andere kat'),
     );
   }

@@ -8,8 +8,8 @@ class TodoService {
   const TodoService();
 
   Future<List<Todo>> fetchTodos() async {
-    final response =
-        await http.get(Uri.parse('https://datminor.nl/todos.json'));
+    final response = await http
+        .get(Uri.parse('https://jsonplaceholder.typicode.com/todos/'));
 
     if (response.statusCode == 200) {
       // server gaf 200 Ok terug, dus we kunnen de data parsen naar json.

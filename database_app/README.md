@@ -1,16 +1,7 @@
-# database_app
+# Database-app
 
-A new Flutter project.
+Kopieer behalve de `lib`-directory ook het bestand `pubspec.yaml` naar de nieuwe directory. Installeer vervolgens de dependencies met `flutter pub get`.
 
-## Getting Started
+Voor de volledigheid: de extra afhankelijkheden voor dit project zijn [http](https://pub.dev/packages/http) en [sqflite](https://pub.dev/packages/sqflite).
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Als je de app opstart worden [de todo's van typicode](https://jsonplaceholder.typicode.com/todos/) opgehaald en weergegeven. In de output-console zie je het pad naar de exacte database (althans als je gebruik maakt van een simulator).

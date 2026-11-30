@@ -40,6 +40,7 @@ class WaterData extends ChangeNotifier {
     final resp = await http.get(url);
     if (resp.statusCode == 200 && resp.body != 'null') {
       final extData = json.decode(resp.body) as Map<String, dynamic>;
+      print(extData);
       for (var w in extData.entries) {
         waterDataList.add(
           WaterModel(
@@ -60,7 +61,7 @@ class WaterData extends ChangeNotifier {
       dotenv.env['FIREBASE_URL']!,
       'water/${water.id}.json',
     );
-    http.delete(url);
+    await http.delete(url);
     waterDataList.removeWhere((el) => el.id == water.id);
     notifyListeners();
   }
