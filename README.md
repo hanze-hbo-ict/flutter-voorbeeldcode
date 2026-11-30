@@ -18,16 +18,14 @@ De volgorde waarin de voorbeelden langskomen is als volgt:
 1. [splash_screen](splash_screen/README.md)
 2. [transition_app](transition_app/README.md)
 3. [list_app](list_app/README.md)
-4. [todo_app](todo_app/README.md)
 
 ### Week 2
-5. [dismiss_app](dismiss_app/README.md)
-6. [reader_tracker](reader_tracker/README.md)
-6. [service_app](service_app/README.md)
-7. [provider_app](provider_app/README.md)
+4. [service_app](service_app/README.md)
+5. [todo_app](todo_app/README.md)
+6. [provider_app](provider_app/README.md)
 
 ### Week 3
-
+7. [reader_tracker](reader_tracker/README.md)
 8. [named_routes_app](named_routes_app/README.md)
 9. [infinite_scroll](infinite_scroll/README.md)
 
