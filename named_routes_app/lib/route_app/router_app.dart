@@ -1,8 +1,8 @@
-import 'package:demo_app/route_app/plaatje_card_named.dart';
-import 'package:demo_app/provider.dart';
-import 'package:demo_app/route_app/beschrijving.dart';
-import 'package:demo_app/route_app/plaatje.dart';
-import 'package:demo_app/normal_app/plaatje_card_normal.dart';
+import '../route_app/plaatje_card_named.dart';
+import '../provider.dart';
+import '../route_app/beschrijving.dart';
+import '../route_app/plaatje.dart';
+import '../normal_app/plaatje_card_normal.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

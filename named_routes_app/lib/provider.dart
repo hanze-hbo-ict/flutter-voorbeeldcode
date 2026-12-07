@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:core';
 
-import 'package:demo_app/models/animal_model.dart';
+import 'models/animal_model.dart';
 import 'package:flutter/material.dart';
 
 class AnimalProvider with ChangeNotifier {

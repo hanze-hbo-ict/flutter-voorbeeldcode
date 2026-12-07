@@ -1,5 +1,5 @@
-import 'package:demo_app/models/animal_model.dart';
-import 'package:demo_app/route_app/util.dart';
+import '../models/animal_model.dart';
+import '../route_app/util.dart';
 import 'package:flutter/material.dart';
 
 class AnimalPicture extends StatelessWidget {

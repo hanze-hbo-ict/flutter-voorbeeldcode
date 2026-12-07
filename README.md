@@ -25,14 +25,15 @@ De volgorde waarin de voorbeelden langskomen is als volgt:
 6. [provider_app](provider_app/README.md)
 
 ### Week 3
-7. [reader_tracker](reader_tracker/README.md)
-8. [named_routes_app](named_routes_app/README.md)
-9. [infinite_scroll](infinite_scroll/README.md)
+7. [database_app](database_app/README.md)
+8. [reader_tracker](reader_tracker/README.md)
+9. [named_routes_app](named_routes_app/README.md)
+10. [infinite_scroll](infinite_scroll/README.md)
 
 ### Week 4
 
-10. [maps_app](maps_app/README.md)
-11. [database_app](database_app/README.md)
+11. [maps_app](maps_app/README.md)
+12. [database_app](database_app/README.md)
 
 ### Week 5
 12. [login_app](login_app/README.md)

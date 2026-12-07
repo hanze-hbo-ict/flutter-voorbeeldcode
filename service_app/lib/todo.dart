@@ -33,6 +33,9 @@ class Todo {
     required this.completed,
   });
 
+  // zie https://dart.dev/language/constructors#factory-constructors voor meer toelichting 
+  // op deze constructie (of, beter, constructor).
+
   factory Todo.fromJson(Map<String, dynamic> json) {
     return switch (json) {
       {

@@ -1,6 +1,6 @@
-import 'package:demo_app/normal_app/beschrijving.dart';
-import 'package:demo_app/models/animal_model.dart';
-import 'package:demo_app/normal_app/plaatje.dart';
+import '../normal_app/beschrijving.dart';
+import '../models/animal_model.dart';
+import '../normal_app/plaatje.dart';
 import 'package:flutter/material.dart';
 
 class AnimalCardNormal extends StatelessWidget {
